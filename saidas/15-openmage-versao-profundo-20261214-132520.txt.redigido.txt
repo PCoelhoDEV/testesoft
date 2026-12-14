@@ -1,0 +1,66 @@
+Saída: /home/pedrocoelho/Downloads/rce-framework-pedro/saidas/15-openmage-versao-profundo-20261214-132520.txt
+== Arquivos do alvo ==
+js/varien/js.js 21602 c3cf3550a378
+js/varien/form.js 11714 30d20c37a549
+js/varien/product.js 25392 e4407c797924
+js/varien/configurable.js 11178 0bbc66719bbe
+js/varien/accordion.js 3993 7498e57fa492
+js/mage/cookies.js 2615 df25e4d8d2c9
+js/mage/translate.js 1597 5bf457515894
+js/mage/captcha.js 0 -
+js/prototype/prototype.js 130212 2ab26e9eaca6
+js/prototype/validation.js 37452 53d113b33f17
+js/scriptaculous/effects.js 38745 328cab78ebb3
+js/scriptaculous/controls.js 34797 394ee4643d5c
+js/scriptaculous/dragdrop.js 31192 2cf9e8530039
+js/scriptaculous/slider.js 10331 727ee107a803
+skin/frontend/base/default/js/opcheckout.js 28645 b07efbfe1779
+skin/frontend/base/default/js/bundle.js 9040 e6ffe459b4ec
+skin/frontend/base/default/css/styles.css 89517 331aa378dfd9
+skin/frontend/base/default/css/widgets.css 4897 91b2c3eb5994
+skin/frontend/base/default/css/print.css 1569 44027968adc5
+lib/Varien/Js.php 0 -
+
+== Tags, match exato e normalizado ==
+v20.19.5 exato 3 normalizado 4 arquivos_norm js/scriptaculous/effects.js,js/scriptaculous/controls.js,js/scriptaculous/slider.js,skin/frontend/base/default/css/widgets.css
+v20.19.0 exato 3 normalizado 4 arquivos_norm js/scriptaculous/effects.js,js/scriptaculous/controls.js,js/scriptaculous/slider.js,skin/frontend/base/default/css/widgets.css
+v20.18.2 exato 3 normalizado 4 arquivos_norm js/scriptaculous/effects.js,js/scriptaculous/controls.js,js/scriptaculous/slider.js,skin/frontend/base/default/css/widgets.css
+v20.18.0 exato 3 normalizado 4 arquivos_norm js/scriptaculous/effects.js,js/scriptaculous/controls.js,js/scriptaculous/slider.js,skin/frontend/base/default/css/widgets.css
+v20.17.0 exato 3 normalizado 4 arquivos_norm js/scriptaculous/effects.js,js/scriptaculous/controls.js,js/scriptaculous/slider.js,skin/frontend/base/default/css/widgets.css
+v20.16.0 exato 3 normalizado 4 arquivos_norm js/scriptaculous/effects.js,js/scriptaculous/controls.js,js/scriptaculous/slider.js,skin/frontend/base/default/css/widgets.css
+v20.15.0 exato 3 normalizado 4 arquivos_norm js/scriptaculous/effects.js,js/scriptaculous/controls.js,js/scriptaculous/slider.js,skin/frontend/base/default/css/widgets.css
+v20.14.0 exato 3 normalizado 4 arquivos_norm js/scriptaculous/effects.js,js/scriptaculous/controls.js,js/scriptaculous/slider.js,skin/frontend/base/default/css/widgets.css
+v20.13.0 exato 3 normalizado 4 arquivos_norm js/scriptaculous/effects.js,js/scriptaculous/controls.js,js/scriptaculous/slider.js,skin/frontend/base/default/css/widgets.css
+v20.12.0 exato 3 normalizado 4 arquivos_norm js/scriptaculous/effects.js,js/scriptaculous/controls.js,js/scriptaculous/slider.js,skin/frontend/base/default/css/widgets.css
+v20.11.0 exato 3 normalizado 4 arquivos_norm js/scriptaculous/effects.js,js/scriptaculous/controls.js,js/scriptaculous/slider.js,skin/frontend/base/default/css/widgets.css
+v20.10.0 exato 3 normalizado 4 arquivos_norm js/scriptaculous/effects.js,js/scriptaculous/controls.js,js/scriptaculous/slider.js,skin/frontend/base/default/css/widgets.css
+v20.9.0 exato 3 normalizado 4 arquivos_norm js/scriptaculous/effects.js,js/scriptaculous/controls.js,js/scriptaculous/slider.js,skin/frontend/base/default/css/widgets.css
+v20.8.0 exato 3 normalizado 4 arquivos_norm js/scriptaculous/effects.js,js/scriptaculous/controls.js,js/scriptaculous/slider.js,skin/frontend/base/default/css/widgets.css
+v20.7.0 exato 3 normalizado 4 arquivos_norm js/scriptaculous/effects.js,js/scriptaculous/controls.js,js/scriptaculous/slider.js,skin/frontend/base/default/css/widgets.css
+v20.6.0 exato 3 normalizado 4 arquivos_norm js/scriptaculous/effects.js,js/scriptaculous/controls.js,js/scriptaculous/slider.js,skin/frontend/base/default/css/widgets.css
+v20.5.0 exato 3 normalizado 4 arquivos_norm js/scriptaculous/effects.js,js/scriptaculous/controls.js,js/scriptaculous/slider.js,skin/frontend/base/default/css/widgets.css
+v20.4.0 exato 3 normalizado 4 arquivos_norm js/scriptaculous/effects.js,js/scriptaculous/controls.js,js/scriptaculous/slider.js,skin/frontend/base/default/css/widgets.css
+v20.3.0 exato 3 normalizado 4 arquivos_norm js/scriptaculous/effects.js,js/scriptaculous/controls.js,js/scriptaculous/slider.js,skin/frontend/base/default/css/widgets.css
+v20.2.0 exato 3 normalizado 4 arquivos_norm js/scriptaculous/effects.js,js/scriptaculous/controls.js,js/scriptaculous/slider.js,skin/frontend/base/default/css/widgets.css
+v20.1.0 exato 3 normalizado 4 arquivos_norm js/scriptaculous/effects.js,js/scriptaculous/controls.js,js/scriptaculous/slider.js,skin/frontend/base/default/css/widgets.css
+v20.0.0 exato 3 normalizado 4 arquivos_norm js/scriptaculous/effects.js,js/scriptaculous/controls.js,js/scriptaculous/slider.js,skin/frontend/base/default/css/widgets.css
+v19.5.3 exato 3 normalizado 4 arquivos_norm js/scriptaculous/effects.js,js/scriptaculous/controls.js,js/scriptaculous/slider.js,skin/frontend/base/default/css/widgets.css
+v19.5.2 exato 3 normalizado 4 arquivos_norm js/scriptaculous/effects.js,js/scriptaculous/controls.js,js/scriptaculous/slider.js,skin/frontend/base/default/css/widgets.css
+v19.5.1 exato 3 normalizado 4 arquivos_norm js/scriptaculous/effects.js,js/scriptaculous/controls.js,js/scriptaculous/slider.js,skin/frontend/base/default/css/widgets.css
+v19.5.0 exato 3 normalizado 4 arquivos_norm js/scriptaculous/effects.js,js/scriptaculous/controls.js,js/scriptaculous/slider.js,skin/frontend/base/default/css/widgets.css
+v19.4.23 exato 3 normalizado 4 arquivos_norm js/scriptaculous/effects.js,js/scriptaculous/controls.js,js/scriptaculous/slider.js,skin/frontend/base/default/css/widgets.css
+v19.4.22 exato 3 normalizado 4 arquivos_norm js/scriptaculous/effects.js,js/scriptaculous/controls.js,js/scriptaculous/slider.js,skin/frontend/base/default/css/widgets.css
+v19.4.21 exato 3 normalizado 4 arquivos_norm js/scriptaculous/effects.js,js/scriptaculous/controls.js,js/scriptaculous/slider.js,skin/frontend/base/default/css/widgets.css
+v19.4.20 exato 3 normalizado 4 arquivos_norm js/scriptaculous/effects.js,js/scriptaculous/controls.js,js/scriptaculous/slider.js,skin/frontend/base/default/css/widgets.css
+v19.4.19 exato 3 normalizado 4 arquivos_norm js/scriptaculous/effects.js,js/scriptaculous/controls.js,js/scriptaculous/slider.js,skin/frontend/base/default/css/widgets.css
+v19.4.18 exato 3 normalizado 4 arquivos_norm js/scriptaculous/effects.js,js/scriptaculous/controls.js,js/scriptaculous/slider.js,skin/frontend/base/default/css/widgets.css
+v19.4.17 exato 3 normalizado 4 arquivos_norm js/scriptaculous/effects.js,js/scriptaculous/controls.js,js/scriptaculous/slider.js,skin/frontend/base/default/css/widgets.css
+v19.4.16 exato 3 normalizado 4 arquivos_norm js/scriptaculous/effects.js,js/scriptaculous/controls.js,js/scriptaculous/slider.js,skin/frontend/base/default/css/widgets.css
+v19.4.15 exato 3 normalizado 4 arquivos_norm js/scriptaculous/effects.js,js/scriptaculous/controls.js,js/scriptaculous/slider.js,skin/frontend/base/default/css/widgets.css
+v19.4.14 exato 3 normalizado 4 arquivos_norm js/scriptaculous/effects.js,js/scriptaculous/controls.js,js/scriptaculous/slider.js,skin/frontend/base/default/css/widgets.css
+v19.4.13 exato 3 normalizado 4 arquivos_norm js/scriptaculous/effects.js,js/scriptaculous/controls.js,js/scriptaculous/slider.js,skin/frontend/base/default/css/widgets.css
+v19.4.12 exato 3 normalizado 4 arquivos_norm js/scriptaculous/effects.js,js/scriptaculous/controls.js,js/scriptaculous/slider.js,skin/frontend/base/default/css/widgets.css
+v19.4.11 exato 3 normalizado 4 arquivos_norm js/scriptaculous/effects.js,js/scriptaculous/controls.js,js/scriptaculous/slider.js,skin/frontend/base/default/css/widgets.css
+v19.4.10 exato 3 normalizado 4 arquivos_norm js/scriptaculous/effects.js,js/scriptaculous/controls.js,js/scriptaculous/slider.js,skin/frontend/base/default/css/widgets.css
+
+Leitura: vários matches normalizados na mesma faixa indicam versão provável. Um match só em arquivo que nunca muda não discrimina versão.

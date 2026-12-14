@@ -1,0 +1,15 @@
+Saída: /home/pedrocoelho/Downloads/rce-framework-pedro/saidas/16-openmage-upload-20261214-133702.txt
+Aviso: este teste envia depoimento de teste. Pode criar registro pendente na loja.
+O PNG valido de comparacao mostra como e a resposta de aceite. Sem ele, aceite e recusa podem parecer iguais.
+Incluir PNG valido de comparacao? Digite SIM ou NAO: Confirmar envio de depoimento de teste? Digite SIM: Home status 200 | cookies ['INGRESSCOOKIE', 'frontend'] | form_key ausente
+teste-seguranca-21ed62fb.png | status 302 | redirect /depoimentos/index/ | tamanho 0 | sinais [] | marcador_na_resposta False
+teste-seguranca-21ed62fb.txt | status 302 | redirect /depoimentos/index/ | tamanho 0 | sinais [] | marcador_na_resposta False
+teste-seguranca-21ed62fb.php | status 302 | redirect /depoimentos/index/ | tamanho 0 | sinais [] | marcador_na_resposta False
+teste-seguranca-21ed62fb.svg | status 302 | redirect /depoimentos/index/ | tamanho 0 | sinais [] | marcador_na_resposta False
+Marcador: teste-seguranca-21ed62fb
+Comparacao teste-seguranca-21ed62fb.txt : mesma assinatura do PNG aceito
+Comparacao teste-seguranca-21ed62fb.php : mesma assinatura do PNG aceito
+Comparacao teste-seguranca-21ed62fb.svg : mesma assinatura do PNG aceito
+Leitura: extensao com a mesma assinatura do PNG provavelmente passou na validacao do formulario.
+Assinatura diferente, com sinal de erro ou formato, indica barreira. Isso nao prova onde gravou nem se executa.
+Nao acessar nem executar arquivo enviado. O marcador serve para o dono achar e apagar os registros de teste.

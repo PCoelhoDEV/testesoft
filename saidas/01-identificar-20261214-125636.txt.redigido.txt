@@ -1,0 +1,85 @@
+Saída: /home/pedrocoelho/Downloads/rce-framework-pedro/saidas/01-identificar-20261214-125636.txt
+
+== Alvo ==
+Host informado no terminal. A cópia redigida troca host/URL por [ALVO].
+
+== DNS ==
+-- A
+172.67.163.203
+104.21.15.192
+-- AAAA
+2606:4700:3035::6815:fc0
+2606:4700:3036::ac43:a3cb
+-- CNAME
+-- MX
+-- NS
+-- SOA
+-- TXT
+-- reverso IPv4
+104.21.15.192 -> 
+172.67.163.203 -> 
+
+== HTTP e HTTPS ==
+-- http
+status=200 tempo=0.787585s ip=2606:4700:3035::6815:fc0 redirect=
+-- https
+status=200 tempo=0.832175s ip=2606:4700:3035::6815:fc0 redirect=
+
+== Cabeçalhos HTTPS sem cookie ==
+HTTP/2 200 
+date: Mon, 14 Dec 2026 15:56:40 GMT
+content-type: text/html; charset=UTF-8
+set-cookie: [redigido]
+set-cookie: [redigido]
+expires: Thu, 19 Nov 1981 08:52:00 GMT
+cache-control: no-store, no-cache, must-revalidate
+pragma: no-cache
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+vary: Accept-Encoding
+x-frame-options: SAMEORIGIN
+strict-transport-security: max-age=31536000; includeSubDomains
+x-content-type-options: nosniff
+referrer-policy: no-referrer-when-downgrade
+x-forwarded-for: 2804:14d:3291:4495:32f5:9a2b:bc43:3f35
+permissions-policy: camera=(self), geolocation=(self), microphone=(self), payment=(self)
+cf-cache-status: DYNAMIC
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=WO6S6U2chGHBhfKZiHlRtAn%2F1c4D9DX8jILfAv%2B8tIaBj%2F%2ByCuHCuKRr6gYAqiPpR8YZ0zhQ1r80IA7Uo4MJy4yPS3OU4UpZoZ2pAn85zZPw%2BBzvol3po%2BFgEeV8S0uCHWiDuvvHZJEhA4%2B8dZK154VeqWB705p%2F9kKYH5f3"}]}
+server: cloudflare
+cf-ray: a69e665a384ba40e-GRU
+alt-svc: h3=":443"; ma=86400
+
+
+== Título ==
+Distribuidora Mega Mix
+
+== Certificado TLS ==
+issuer=C = US, O = Let's Encrypt, CN = YE1
+subject=CN = distribuidoramegamix.com.br
+notBefore=Nov 10 13:59:32 2026 GMT
+notAfter=Feb  8 13:59:31 2027 GMT
+X509v3 Subject Alternative Name: 
+    DNS:*.distribuidoramegamix.com.br, DNS:distribuidoramegamix.com.br
+
+== WhatWeb ==
+[ALVO] [200 OK] CloudFlare, Cookies[INGRESSCOOKIE,frontend], Country[UNITED STATES][US], Email[johndoe@domain.com], Google-Analytics[Universal] [UA-138878981-1], HTML5, HTTPServer[cloudflare], HttpOnly[INGRESSCOOKIE,frontend], IP[104.21.15.192], JQuery[1.12.4], Magento, Open-Graph-Protocol[website], PasswordField[login[password]], Prototype, Script[text/javascript], Scriptaculous, Strict-Transport-Security[max-age=31536000; includeSubDomains], Title[Distribuidora Mega Mix], UncommonHeaders[report-to,x-content-type-options,referrer-policy,x-forwarded-for,permissions-policy,nel,cf-cache-status,cf-ray,alt-svc], X-Forwarded-For[191.183.38.80], X-Frame-Options[SAMEORIGIN], X-UA-Compatible[IE=edge]
+
+== Nmap top 1000 com serviço e versão ==
+XML: /home/pedrocoelho/Downloads/rce-framework-pedro/saidas/identificacao-20261214-125656.xml
+Starting Nmap 7.94SVN ( https://nmap.org ) at 2026-12-14 12:56 -03
+Warning: 172.67.163.203 giving up on port because retransmission cap hit (1).
+Nmap scan report for [ALVO] (172.67.163.203)
+Host is up, received user-set (0.14s latency).
+Other addresses for [ALVO] (not scanned): 2606:4700:3035::6815:fc0 2606:4700:3036::ac43:a3cb 104.21.15.192
+Not shown: 996 filtered tcp ports (no-response)
+PORT     STATE SERVICE  REASON         VERSION
+80/tcp   open  http     syn-ack ttl 54 Cloudflare http proxy
+443/tcp  open  ssl/http syn-ack ttl 54 Cloudflare http proxy
+8080/tcp open  http     syn-ack ttl 54 Cloudflare http proxy
+8443/tcp open  ssl/http syn-ack ttl 54 Cloudflare http proxy
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 24.46 seconds
+
+== Leitura rápida ==
+Guarde: produto, versão, porta aberta, borda/CDN, login/admin/staging e qualquer serviço fora de 80/443.
+Próxima etapa: ./scripts/02-versao-config.sh

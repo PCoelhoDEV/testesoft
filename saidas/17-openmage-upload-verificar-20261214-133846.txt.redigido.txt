@@ -1,0 +1,5 @@
+Saída: /home/pedrocoelho/Downloads/rce-framework-pedro/saidas/17-openmage-upload-verificar-20261214-133846.txt
+/depoimentos/index/ status 200 tamanho 362426 marcador False arquivos_marcador 0
+/depoimentos/ status 200 tamanho 362414 marcador False arquivos_marcador 0
+/ status 200 tamanho 404950 marcador False arquivos_marcador 0
+Leitura: marcador ou arquivo na listagem publica confirma gravacao/exposicao. Ausencia pode ser moderacao pendente, nao prova rejeicao.

@@ -1,0 +1,19 @@
+Saída: /home/pedrocoelho/Downloads/rce-framework-pedro/saidas/00-setup-20261214-125625.txt
+
+== Ferramentas ==
+OK      curl
+OK      jq
+OK      python3
+OK      dig
+OK      openssl
+OK      whatweb
+OK      nmap
+OK      nuclei
+OK      searchsploit
+OK      msfconsole
+OK      wpscan
+OK      osv-scanner
+OK      node
+
+== Pacotes básicos ==
+Instalar/atualizar pacotes básicos com apt? Digite SIM: 

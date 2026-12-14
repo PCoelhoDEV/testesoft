@@ -1,0 +1,41 @@
+Saída: /home/pedrocoelho/Downloads/rce-framework-pedro/saidas/00-setup-20261214-125424.txt
+
+== Ferramentas ==
+OK      curl
+OK      jq
+OK      python3
+OK      dig
+OK      openssl
+OK      whatweb
+OK      nmap
+OK      nuclei
+OK      searchsploit
+OK      msfconsole
+FALTA   wpscan
+FALTA   osv-scanner
+OK      node
+
+== Pacotes básicos ==
+Instalar/atualizar pacotes básicos com apt? Digite SIM: Pulando apt.
+
+== Nuclei ==
+[[34mINF[0m] Nuclei Engine Version: v3.11.1
+[[34mINF[0m] Nuclei Config Directory: /home/pedrocoelho/.config/nuclei
+[[34mINF[0m] Nuclei Cache Directory: /home/pedrocoelho/.cache/nuclei
+[[34mINF[0m] PDCP Directory: /home/pedrocoelho/.pdcp
+
+                     __     _
+   ____  __  _______/ /__  (_)
+  / __ \/ / / / ___/ / _ \/ /
+ / / / / /_/ / /__/ /  __/ /
+/_/ /_/\__,_/\___/_/\___/_/   v3.11.1
+
+		projectdiscovery.io
+
+[[34mINF[0m] No new updates found for nuclei templates
+Templates CVE: 4988
+Templates KEV/vKEV: 2365
+Templates WordPress: 1909
+Templates RCE: 6853
+
+== CISA KEV ==

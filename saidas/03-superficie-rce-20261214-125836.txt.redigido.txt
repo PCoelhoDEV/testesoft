@@ -1,0 +1,159 @@
+Saída: /home/pedrocoelho/Downloads/rce-framework-pedro/saidas/03-superficie-rce-20261214-125836.txt
+status inicial: 200
+arquivos JS/CSS lidos: 47
+
+== Formulários e entradas ==
+form GET [ALVO]/catalogsearch/result/ campos= q
+form POST [ALVO]/customer/account/loginPost/ campos= mini-login,mini-password
+form POST [ALVO]/depoimentos/index/submit/ campos= usuario,cidade,estado,estado,email,testimonial_img,rating_1,rating_2,rating_3,rating_4,rating_5,texto
+form POST [ALVO]/newsletterprime/subscriber/new/ campos= name,cellphone,email
+SINAL: input de arquivo no HTML
+
+== Rotas e chamadas candidatas ==
+/.swf
+//$1/p/$2/media/
+//*
+//about:blank
+//maps.google.
+//player.vimeo.com/video/$1
+//twitpic.com/show/full/$1/
+//www.dailymotion.com/swf/video/$1
+//www.google-analytics.com/analytics.js
+//www.metacafe.com/fplayer/
+//www.youtube.com/embed/$3
+/called
+/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js
+/conheca-nossa-loja
+/customer/account/edit/changepass/1/
+/customer/address/
+/eletronicos-atacado/aparelhos-de-som-atacado/caixas-de-som-atacado.html
+/enhanced-ecommerce-analytics/OnlineRefresh
+/enhanced-ecommerce-analytics/ProductsInf
+/following-sibling::*
+/g,
+/games-atacado/controle-para-games.html
+/iluminacao-atacado.html
+/js/vendor/jquery-1.12.4.min.js
+/marcas/bomvink.html
+/marcas/exbom.html
+/marcas/it-blue.html
+/marcas/kaidi.html
+/marcas/kapbom.html
+/marcas/knup.html
+/marcas/lelong.html
+/marcas/revenger.html
+/marcas/tomate.html
+/novidades.html
+/politica-de-entrega
+/politica-de-pagamento
+/politica-de-privacidade
+/quem-somos
+/sales/order/history/
+/search/ajax/getSearchPlaceHolder
+/search/ajax/history
+/trocas-e-devolucoes
+/umidificadores-atacado/umidificador-aromatico.html
+/url/
+accountID
+api
+api-
+api-ixn-
+api-response
+api-setUserIdAndResetSession
+report
+reporting
+template
+userDataBehavior
+username
+
+== Domínios citados ==
+accounts.google.com
+ajax.googleapis.com
+api.whatsapp.com
+backbonejs.org
+benalman.com
+blogs.law.harvard.edu
+code.google.com
+connect.facebook.net
+custom.transaction
+diveintomark.org
+encytemedia.com
+fonts.googleapis.com
+fonts.gstatic.com
+github.com
+googleads.g.doubleclick.net
+js-agent.newrelic.com
+kenwheeler.github.io
+mir.aculo.us
+opensource.org
+outwestmedia.com
+s.pinimg.com
+s.ytimg.com
+script.aculo.us
+ssl.google-analytics.com
+static.biggylabs.com.br
+static.cloudflareinsights.com
+static.getbutton.io
+static.whatshelp.io
+stats.g.doubleclick.net
+tetlaw.id.au
+vimeo.com
+web.whatsapp.com
+whatsapp.com
+widget.getbutton.io
+www.bis2bis.com.br
+[ALVO]
+www.example.com
+www.facebook.com
+www.google-analytics.com
+www.google.com
+www.google.com.br
+www.googleadservices.com
+www.googletagmanager.com
+www.instagram.com
+www.magentocommerce.com
+www.mercurytide.co.uk
+www.tirsen.com
+www.w3.org
+www.youtube.com
+
+== Palavras de risco ==
+admin: 6
+upload: 1
+import: 1289
+export: 43
+restore: 17
+template: 33
+cron: 3
+queue: 145
+convert: 22
+image: 315
+xml: 139
+eval: 90
+exec: 64
+cookie: 43
+redirect: 4
+payment: 5
+checkout: 30
+coupon: 12
+price: 618
+pix: 14
+sourceMappingURL: 2
+debug: 31
+graphql: 2
+
+== Trechos de sink e função perigosa, redigidos ==
+[upload] earch]{-webkit-appearance:textfield;outline-offset:-2px}[type=search]::-webkit-search-cancel-button,[type=search]::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}[hidden],template{display:none}button,input[type="submit"],input[type="reset"],input[type="button"]{cursor:pointer}button:focus,input:focus,img,sel
+[import] ,"TZ",0,i,"Vh",0,"errorDuringReplay","_s",0,{DomContentLoaded:0,Load:1,FullSnapshot:2,IncrementalSnapshot:3,Meta:4,Custom:5},"bc",0,{RESET:{message:"Session was reset",sm:"Reset"},IMPORT:{message:"Recorder failed to import",sm:"Import"},TOO_MANY:{message:"429: Too Many Requests",sm:"Too-Many"},TOO_BIG:{message:"Payload was too large",sm:"Too-Big"},CROSS_TAB:{message:"Session Entity was set to OFF on ano
+[restore] r 'contents' or { } with provided values scaleFrom: 100.0, scaleTo: percent }, arguments[2] || { }); this.start(options); }, setup: function() { this.restoreAfterFinish = this.options.restoreAfterFinish || false; this.elementPositioning = this.element.getStyle('position'); this.originalStyle = { }; ['top','left','width','height','fontSize'].each( function(k) {
+[template] i,aa=/^\s+/,ba="abbr|article|aside|audio|bdi|canvas|data|datalist|details|dialog|figcaption|figure|footer|header|hgroup|main|mark|meter|nav|output|picture|progress|section|summary|template|time|video";function ca(a){var b=ba.split("|"),c=a.createDocumentFragment();if(c.createElement)while(b.length)c.createElement(b.pop());return c}!function(){var a=d.createElement("div"),b=d.createDocumentFragment(),c=d.c
+[convert] et("product"); let qty = cartData.get("qty"); if(product === null || product === "" || qty === null || qty === "") return; /* Converting zero to minimum value */ if(qty === 0 || qty === '0'){ qty = 1; } /* Detecting if is not a simple product */ for (const [key] of event.detail.cartData.
+[eval(] );if(h)for(j=i[i.length-1].ownerDocument,n.map(i,Ea),m=0;h>m;m++)g=i[m],_.test(g.type||"")&&!n._data(g,"globalEval")&&n.contains(j,g)&&(g.src?n._evalUrl&&n._evalUrl(g.src):n.globalEval((g.text||g.textContent||g.innerHTML||"").replace(za,"")));k=e=null}return a}function Ia(a,b,c){for(var d,e=b?n.filter(b,a):a,f=0;null!=(d=e[f]);f++)c||1!==d.nodeType||n.cleanData(ea(d)),d.parentNode&&(c&&n.contains(d.own
+[exec(] ,o,r,s,w=b&&b.ownerDocument,x=b?b.nodeType:9;if(d=d||[],"string"!=typeof a||!a||1!==x&&9!==x&&11!==x)return d;if(!e&&((b?b.ownerDocument||b:v)!==n&&m(b),b=b||n,p)){if(11!==x&&(o=$.exec(a)))if(f=o[1]){if(9===x){if(!(j=b.getElementById(f)))return d;if(j.id===f)return d.push(j),d}else if(w&&(j=w.getElementById(f))&&t(b,j)&&j.id===f)return d.push(j),d}else{if(o[2])return H.apply(d,b.getElementsByTagName(a)
+[xml] gm.newrelic&&(n.gm.newrelic=n.gm.NREUM),n.gm.NREUM}function d(){let e=c();return e.o||(e.o={ST:n.gm.setTimeout,SI:n.gm.setImmediate||n.gm.setInterval,CT:n.gm.clearTimeout,XHR:n.gm.XMLHttpRequest,REQ:n.gm.Request,EV:n.gm.Event,PR:n.gm.Promise,MO:n.gm.MutationObserver,FETCH:n.gm.fetch,WS:n.gm.WebSocket},(0,a.i)(...Object.values(e.o))),e}function u(e,t){let r=c();r.initializedAgents??={},t.initializedAt
+[admin] ype="text/javascript" src="/vendor/BIS2BIS/Search/view/web/frontend/js/core/underscore.js?q=20251216"></script> <script type="text/javascript" src="/vendor/BIS2BIS/Search/view/web/adminhtml/js/help.js?q=20251216"></script> <script type="text/javascript" src="/vendor/BIS2BIS/Search/view/web/frontend/js/core/backbone.js?q=20251216"></script> <script type="text/javascript" src="/vendor/BIS2BIS/Search/view
+[baseUrl] t'), ['odd', 'even', 'last']); decorateGeneric(list.select('dd'), ['odd', 'even', 'last']); } } /** * Parse SID and produces the correct URL */ function parseSidUrl(baseUrl, urlExt) { sidPos = baseUrl.indexOf('/?SID='); sid = ''; urlExt = (urlExt != undefined) ? urlExt : ''; if(sidPos > -1) { sid = '?' + baseUrl.substring(sidPos + 2); baseUrl = baseUrl.subs
+
+Leitura: rota/palavra no bundle é mapa, não prova. Sink que importa é onde entrada encosta em código, comando, template, arquivo, XML, objeto serializado ou função admin.
+
+Próxima etapa: ./scripts/04-cve-recente.sh

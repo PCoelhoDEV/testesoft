@@ -1,0 +1,109 @@
+Saída: /home/pedrocoelho/Downloads/rce-framework-pedro/saidas/02-versao-config-20261214-130605.txt
+
+== Página inicial ==
+status: 200 tamanho: 405543
+server: cloudflare
+cf-ray: a69e742d79f76b86-GRU
+título: Distribuidora Mega Mix
+
+== Sinais de produto e versão ==
+magento: catalogsearch, checkout/cart, customer/account, js/varien, mage/cookies, skin/frontend
+openmage: js/varien, prototype/prototype, skin/frontend
+
+== Assets do mesmo host ==
+/js/vendor/jquery-1.12.4.min.js
+/skin/frontend/megamix/2024/css/screen.css?q=20251216
+/skin/frontend/base/default/css/avisolgpd.css?q=20251216
+/skin/frontend/base/default/css/bannerebit.css?q=20251216
+/skin/frontend/megamix/2024/css/minicart/custom.css?q=20251216
+/vendor/BIS2BIS/Search/view/web/frontend/css/search.css?q=20251216
+/vendor/BIS2BIS/Search/view/web/frontend/css/search_base.css?q=20251216
+/js/bis2bis/device/detector.js?q=20251216
+/js/vendor/jquery-noconflict.js?q=20251216
+/js/vendor/jquery-migrate-1.4.1.min.js?q=20251216
+/js/jquery/plugins.min.js?q=20251216
+/js/fancybox/funcoesFancy.js?q=20251216
+/js/prototype/prototype.min.js?q=20251216
+/js/lib/ccard.js?q=20251216
+/js/prototype/validation.js?q=20251216
+/js/scriptaculous/effects.js?q=20251216
+/js/scriptaculous/controls.js?q=20251216
+/js/varien/js.js?q=20251216
+/js/varien/form.js?q=20251216
+/js/mage/translate.js?q=20251216
+/js/mage/cookies.js?q=20251216
+/js/avisolgpd/avisolgpd.min.js?q=20251216
+/js/bannerebit/ebit.js?q=20251216
+/js/newsletterprime/newsletterprime.js?q=20251216
+/vendor/BIS2BIS/Search/view/web/frontend/js/jstorage.js?q=20251216
+/vendor/BIS2BIS/Search/view/web/frontend/js/core/jquery.min.js?q=20251216
+/vendor/BIS2BIS/Search/view/web/frontend/js/core/underscore.js?q=20251216
+/vendor/BIS2BIS/Search/view/web/adminhtml/js/help.js?q=20251216
+/vendor/BIS2BIS/Search/view/web/frontend/js/core/backbone.js?q=20251216
+/vendor/BIS2BIS/Search/view/web/frontend/js/autocomplete/form.js?q=20251216
+/vendor/BIS2BIS/Search/view/web/frontend/js/autocomplete/autocomplete.js?q=20251216
+/vendor/BIS2BIS/Search/view/web/frontend/js/history.js?q=20251216
+/vendor/BIS2BIS/Search/view/web/frontend/js/search.js?q=20251216
+/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js
+/js/jquery/marcascategoria.js?q=20251216
+/js/quickview/quickview.js?q=20251216
+/js/quickview/quickview.custom.js?q=20251216
+/js/ecommerceteam/cloud-zoom.1.0.2.min.js?q=20251216
+/js/jquery/jquery.inputCtl.min.js?q=20251216
+/js/freteproduto/index.js?q=20251216
+
+== Cabeçalhos de segurança e CORS ==
+strict-transport-security: max-age=31536000; includeSubDomains
+content-security-policy: ausente
+x-frame-options: SAMEORIGIN
+x-content-type-options: nosniff
+referrer-policy: no-referrer-when-downgrade
+permissions-policy: camera=(self), geolocation=(self), microphone=(self), payment=(self)
+access-control-allow-origin: ausente
+access-control-allow-credentials: ausente
+OPTIONS origem inventada: 405 acao= ausente credenciais= ausente
+
+== Endpoints conhecidos, só status e tamanho ==
+/robots.txt              status=200 tamanho=1391     tipo=text/plain
+/sitemap.xml             status=404 tamanho=302991   tipo=text/html; charset=UTF-8
+/wp-json/                status=404 tamanho=302991   tipo=text/html; charset=UTF-8
+/xmlrpc.php              status=404 tamanho=302991   tipo=text/html; charset=UTF-8
+/wp-login.php            status=404 tamanho=302991   tipo=text/html; charset=UTF-8
+/readme.html             status=404 tamanho=302991   tipo=text/html; charset=UTF-8
+/license.txt             status=404 tamanho=302991   tipo=text/html; charset=UTF-8
+/swagger-ui.html         status=404 tamanho=302991   tipo=text/html; charset=UTF-8
+/swagger                 status=404 tamanho=302991   tipo=text/html; charset=UTF-8
+/openapi.json            status=404 tamanho=302991   tipo=text/html; charset=UTF-8
+/api/docs                status=404 tamanho=302991   tipo=text/html; charset=UTF-8
+/graphql                 status=404 tamanho=302991   tipo=text/html; charset=UTF-8
+/health                  status=404 tamanho=302991   tipo=text/html; charset=UTF-8
+/healthz                 status=404 tamanho=302991   tipo=text/html; charset=UTF-8
+/version                 status=404 tamanho=302991   tipo=text/html; charset=UTF-8
+/.env                    status=403 tamanho=513      tipo=text/html
+/.git/HEAD               status=403 tamanho=513      tipo=text/html
+/server-status           status=404 tamanho=302991   tipo=text/html; charset=UTF-8
+/actuator/health         status=404 tamanho=302991   tipo=text/html; charset=UTF-8
+/actuator/env            status=404 tamanho=302991   tipo=text/html; charset=UTF-8
+/debug                   status=404 tamanho=302991   tipo=text/html; charset=UTF-8
+/admin                   status=200 tamanho=85439    tipo=text/html; charset=UTF-8
+/login                   status=404 tamanho=302991   tipo=text/html; charset=UTF-8
+/magento_version         status=404 tamanho=302991   tipo=text/html; charset=UTF-8
+/RELEASE_NOTES.txt       status=404 tamanho=302991   tipo=text/html; charset=UTF-8
+/app/etc/local.xml       status=403 tamanho=513      tipo=text/html
+/downloader/             status=403 tamanho=513      tipo=text/html
+/api/rest                status=404 tamanho=302991   tipo=text/html; charset=UTF-8
+/api/soap                status=500 tamanho=269      tipo=text/xml; charset=utf-8
+/index.php/api/rest      status=404 tamanho=302991   tipo=text/html; charset=UTF-8
+/rest/V1/store/storeConfigs status=404 tamanho=302991   tipo=text/html; charset=UTF-8
+/graphql                 status=404 tamanho=302991   tipo=text/html; charset=UTF-8
+/media/custom_options/quote/ status=404 tamanho=302991   tipo=text/html; charset=UTF-8
+/var/log/system.log      status=403 tamanho=513      tipo=text/html
+/var/report/             status=403 tamanho=513      tipo=text/html
+
+== Favicon hash ==
+status: 200 tamanho: 15086 md5: 1609647cc70c12ece2c00a6d773ab822
+
+Leitura: versão em asset/readme/generator é pista forte. Endpoint 200 não prova falha; confirma produto, exposição ou configuração para cruzar com CVE.
+
+Próxima etapa: ./scripts/03-superficie-rce.sh
+Cópia redigida: /home/pedrocoelho/Downloads/rce-framework-pedro/saidas/02-versao-config-20261214-130605.txt.redigido.txt

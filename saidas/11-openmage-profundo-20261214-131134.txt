@@ -1,0 +1,169 @@
+Saída: /home/pedrocoelho/Downloads/rce-framework-pedro/saidas/11-openmage-profundo-20261214-131134.txt
+
+== Admin e cookies, sem valores ==
+admin status 200 tamanho 85433
+strict-transport-security : max-age=31536000; includeSubDomains
+content-security-policy : ausente
+x-frame-options : SAMEORIGIN
+x-content-type-options : nosniff
+referrer-policy : no-referrer-when-downgrade
+cookie INGRESSCOOKIE flags Secure,HttpOnly
+cookie adminhtml flags Secure,HttpOnly
+captcha 0
+recaptcha 0
+turnstile 0
+two-factor 0
+2fa 0
+form_key 1
+forgotpassword 1
+
+== Operações SOAP/WSDL ==
+status 200 tamanho 308346 operacoes 134
+call
+catalogCategoryAssignProduct
+catalogCategoryAssignedProducts
+catalogCategoryAttributeCurrentStore
+catalogCategoryAttributeList
+catalogCategoryAttributeOptions
+catalogCategoryCreate
+catalogCategoryCurrentStore
+catalogCategoryDelete
+catalogCategoryInfo
+catalogCategoryLevel
+catalogCategoryMove
+catalogCategoryRemoveProduct
+catalogCategoryTree
+catalogCategoryUpdate
+catalogCategoryUpdateProduct
+catalogInventoryStockItemList
+catalogInventoryStockItemUpdate
+catalogInventoryStockPriceItemListV2
+catalogProductAttributeAttrToTeste
+catalogProductAttributeCurrentStore
+catalogProductAttributeList
+catalogProductAttributeMediaCreate
+catalogProductAttributeMediaCurrentStore
+catalogProductAttributeMediaInfo
+catalogProductAttributeMediaList
+catalogProductAttributeMediaRemove
+catalogProductAttributeMediaTypes
+catalogProductAttributeMediaUpdate
+catalogProductAttributeOptions
+catalogProductAttributeOptionsDelete
+catalogProductAttributeOptionsEdit
+catalogProductAttributeOptionsEditV2
+catalogProductAttributeSetList
+catalogProductAttributeTierPriceInfo
+catalogProductAttributeTierPriceUpdate
+catalogProductCreate
+catalogProductCurrentStore
+catalogProductDelete
+catalogProductGetSpecialPrice
+catalogProductInfo
+catalogProductLinkAssign
+catalogProductLinkAttributes
+catalogProductLinkList
+catalogProductLinkRemove
+catalogProductLinkTypes
+catalogProductLinkUpdate
+catalogProductList
+catalogProductListV2
+catalogProductSetSpecialPrice
+catalogProductTypeList
+catalogProductUpdate
+compreJuntoAddProduct
+compreJuntoCreate
+compreJuntoDelete
+compreJuntoEdit
+compreJuntoInfo
+compreJuntoList
+compreJuntoRemoveProduct
+customerAddressCreate
+customerAddressDelete
+customerAddressInfo
+customerAddressInfoerp
+customerAddressList
+customerAddressUpdate
+customerCustomerCreate
+customerCustomerDelete
+customerCustomerInfo
+customerCustomerList
+customerCustomerUpdate
+customerGroupList
+directoryCountryList
+directoryRegionList
+endSession
+giftMessageSetForQuote
+giftMessageSetForQuoteItem
+giftMessageSetForQuoteProduct
+globalFaults
+gubeeOrderAdditionalInformationUpdate
+login
+marketplaceDelivered
+multiCall
+notaFiscalEdit
+notaFiscalInfo
+notaFiscalSend
+resourceFaults
+resources
+salesOrderAddComment
+salesOrderCancel
+salesOrderChangeUpdated
+salesOrderCreditmemoAddComment
+salesOrderCreditmemoCancel
+salesOrderCreditmemoCreate
+salesOrderCreditmemoInfo
+salesOrderCreditmemoList
+salesOrderHold
+salesOrderInfo
+salesOrderInvoiceAddComment
+salesOrderInvoiceCancel
+salesOrderInvoiceCapture
+salesOrderInvoiceCreate
+salesOrderInvoiceInfo
+salesOrderInvoiceList
+salesOrderInvoiceVoid
+salesOrderList
+salesOrderListV2
+salesOrderMarketplaceUpdate
+salesOrderShipmentAddComment
+salesOrderShipmentAddTrack
+salesOrderShipmentCreate
+salesOrderShipmentGetCarriers
+salesOrderShipmentInfo
+salesOrderShipmentList
+salesOrderShipmentRemoveTrack
+salesOrderUnhold
+shoppingCartCouponAdd
+shoppingCartCouponRemove
+shoppingCartCreate
+shoppingCartCustomerAddresses
+shoppingCartCustomerSet
+shoppingCartInfo
+shoppingCartLicense
+shoppingCartOrder
+shoppingCartPaymentList
+shoppingCartPaymentMethod
+shoppingCartProductAdd
+shoppingCartProductList
+shoppingCartProductMoveToCustomerQuote
+shoppingCartProductRemove
+shoppingCartProductUpdate
+shoppingCartShippingList
+shoppingCartShippingMethod
+shoppingCartTotals
+startSession
+
+== Formulários da home, sem enviar ==
+method get enctype - file_inputs 0 accept [] campos q action_path [ALVO]/catalogsearch/result/
+method post enctype - file_inputs 0 accept [] campos login[password],login[username] action_path [ALVO]/customer/account/loginPost/
+method post enctype multipart/form-data file_inputs 1 accept [] campos cidade,email,estado,rating_summary,testimonialForm,testimonial_img,texto,usuario action_path [ALVO]/depoimentos/index/submit/
+method post enctype - file_inputs 0 accept [] campos cellphone,email,name action_path [ALVO]/newsletterprime/subscriber/new/
+
+== Source maps em assets ==
+/vendor/BIS2BIS/Search/view/web/frontend/css/search_base.css maps ['search_base.css.map']
+/skin/frontend/megamix/2024/css/screen.css maps ['screen.css.map']
+source maps encontrados 2
+
+Leitura: WSDL lista mapa de API legada. Cookie sem Secure/HttpOnly e admin sem captcha são configuração. Formulário com file input é superfície; não enviar arquivo nesta etapa.
+Cópia redigida: /home/pedrocoelho/Downloads/rce-framework-pedro/saidas/11-openmage-profundo-20261214-131134.txt.redigido.txt

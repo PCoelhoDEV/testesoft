@@ -1,0 +1,143 @@
+Saída: /home/pedrocoelho/Downloads/rce-framework-pedro/saidas/00-setup-20261214-125346.txt
+
+== Ferramentas ==
+OK      curl
+OK      jq
+OK      python3
+OK      dig
+OK      openssl
+OK      whatweb
+OK      nmap
+OK      nuclei
+OK      searchsploit
+OK      msfconsole
+FALTA   wpscan
+FALTA   osv-scanner
+OK      node
+
+== Pacotes básicos ==
+Instalar/atualizar pacotes básicos com apt? Digite SIM: 
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+Atingido:1 https://download.docker.com/linux/ubuntu noble InRelease
+Atingido:2 https://dl.winehq.org/wine-builds/ubuntu noble InRelease
+Atingido:3 https://packages.microsoft.com/repos/code stable InRelease
+Ignorar:4 https://downloads.claude.ai/claude-desktop/apt/stable stable InRelease
+Atingido:5 https://dl.google.com/linux/chrome-stable/deb stable InRelease
+Atingido:6 http://security.ubuntu.com/ubuntu noble-security InRelease
+Atingido:7 https://downloads.claude.ai/claude-desktop/apt/stable stable Release
+Atingido:9 https://downloads.cursor.com/aptrepo stable InRelease
+Atingido:10 http://archive.ubuntu.com/ubuntu noble InRelease
+Atingido:11 https://packages.redis.io/deb noble InRelease
+Atingido:12 http://archive.ubuntu.com/ubuntu noble-updates InRelease
+Atingido:13 https://downloads.metasploit.com/data/releases/metasploit-framework/apt lucid InRelease
+Atingido:14 http://archive.ubuntu.com/ubuntu noble-backports InRelease
+Atingido:15 https://packages.sury.org/php noble InRelease
+Atingido:16 http://dell.archive.canonical.com noble InRelease
+Atingido:17 http://oem.archive.canonical.com noble InRelease
+Lendo listas de pacotes...
+Construindo árvore de dependências...
+Lendo informação de estado...
+35 pacotes podem ser atualizados. Execute 'apt list --upgradable' para vê-los.
+W: Pulando a aquisição do arquivo configurado 'somerville-kakuna/binary-amd64/Packages', pois o repositório 'http://dell.archive.canonical.com noble InRelease' não tem o componente 'somerville-kakuna' (componente escrito incorretamente no sources.list?)
+W: Pulando a aquisição do arquivo configurado 'somerville-kakuna/binary-i386/Packages', pois o repositório 'http://dell.archive.canonical.com noble InRelease' não tem o componente 'somerville-kakuna' (componente escrito incorretamente no sources.list?)
+W: Pulando a aquisição do arquivo configurado 'somerville-kakuna/i18n/Translation-pt', pois o repositório 'http://dell.archive.canonical.com noble InRelease' não tem o componente 'somerville-kakuna' (componente escrito incorretamente no sources.list?)
+W: Pulando a aquisição do arquivo configurado 'somerville-kakuna/i18n/Translation-en', pois o repositório 'http://dell.archive.canonical.com noble InRelease' não tem o componente 'somerville-kakuna' (componente escrito incorretamente no sources.list?)
+W: Pulando a aquisição do arquivo configurado 'somerville-kakuna/i18n/Translation-pt_BR', pois o repositório 'http://dell.archive.canonical.com noble InRelease' não tem o componente 'somerville-kakuna' (componente escrito incorretamente no sources.list?)
+W: Pulando a aquisição do arquivo configurado 'somerville-kakuna/dep11/Components-amd64.yml', pois o repositório 'http://dell.archive.canonical.com noble InRelease' não tem o componente 'somerville-kakuna' (componente escrito incorretamente no sources.list?)
+W: Pulando a aquisição do arquivo configurado 'somerville-kakuna/dep11/icons-48x48.tar', pois o repositório 'http://dell.archive.canonical.com noble InRelease' não tem o componente 'somerville-kakuna' (componente escrito incorretamente no sources.list?)
+W: Pulando a aquisição do arquivo configurado 'somerville-kakuna/dep11/icons-64x64.tar', pois o repositório 'http://dell.archive.canonical.com noble InRelease' não tem o componente 'somerville-kakuna' (componente escrito incorretamente no sources.list?)
+W: Pulando a aquisição do arquivo configurado 'somerville-kakuna/dep11/icons-64x64@2.tar', pois o repositório 'http://dell.archive.canonical.com noble InRelease' não tem o componente 'somerville-kakuna' (componente escrito incorretamente no sources.list?)
+W: Pulando a aquisição do arquivo configurado 'somerville-kakuna/cnf/Commands-amd64', pois o repositório 'http://dell.archive.canonical.com noble InRelease' não tem o componente 'somerville-kakuna' (componente escrito incorretamente no sources.list?)
+W: Pulando a aquisição do arquivo configurado 'oem/binary-amd64/Packages', pois o repositório 'http://oem.archive.canonical.com noble InRelease' não tem o componente 'oem' (componente escrito incorretamente no sources.list?)
+W: Pulando a aquisição do arquivo configurado 'oem/binary-i386/Packages', pois o repositório 'http://oem.archive.canonical.com noble InRelease' não tem o componente 'oem' (componente escrito incorretamente no sources.list?)
+W: Pulando a aquisição do arquivo configurado 'oem/i18n/Translation-pt_BR', pois o repositório 'http://oem.archive.canonical.com noble InRelease' não tem o componente 'oem' (componente escrito incorretamente no sources.list?)
+W: Pulando a aquisição do arquivo configurado 'oem/i18n/Translation-en', pois o repositório 'http://oem.archive.canonical.com noble InRelease' não tem o componente 'oem' (componente escrito incorretamente no sources.list?)
+W: Pulando a aquisição do arquivo configurado 'oem/i18n/Translation-pt', pois o repositório 'http://oem.archive.canonical.com noble InRelease' não tem o componente 'oem' (componente escrito incorretamente no sources.list?)
+W: Pulando a aquisição do arquivo configurado 'oem/dep11/Components-amd64.yml', pois o repositório 'http://oem.archive.canonical.com noble InRelease' não tem o componente 'oem' (componente escrito incorretamente no sources.list?)
+W: Pulando a aquisição do arquivo configurado 'oem/dep11/icons-48x48.tar', pois o repositório 'http://oem.archive.canonical.com noble InRelease' não tem o componente 'oem' (componente escrito incorretamente no sources.list?)
+W: Pulando a aquisição do arquivo configurado 'oem/dep11/icons-64x64.tar', pois o repositório 'http://oem.archive.canonical.com noble InRelease' não tem o componente 'oem' (componente escrito incorretamente no sources.list?)
+W: Pulando a aquisição do arquivo configurado 'oem/dep11/icons-64x64@2.tar', pois o repositório 'http://oem.archive.canonical.com noble InRelease' não tem o componente 'oem' (componente escrito incorretamente no sources.list?)
+W: Pulando a aquisição do arquivo configurado 'oem/cnf/Commands-amd64', pois o repositório 'http://oem.archive.canonical.com noble InRelease' não tem o componente 'oem' (componente escrito incorretamente no sources.list?)
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+Lendo listas de pacotes...
+Construindo árvore de dependências...
+Lendo informação de estado...
+curl já é a versão mais nova (8.5.0-2ubuntu10.16).
+jq já é a versão mais nova (1.7.1-3ubuntu0.24.04.3).
+dnsutils já é a versão mais nova (1:9.18.39-0ubuntu0.24.04.9).
+openssl já é a versão mais nova (3.0.13-0ubuntu3.18).
+whatweb já é a versão mais nova (0.5.5-1).
+nmap já é a versão mais nova (7.94+git20230807.3be01efb1+dfsg-3build2).
+python3 já é a versão mais nova (3.12.3-0ubuntu2.1).
+libxml2-utils já é a versão mais nova (2.9.14+dfsg-1.3ubuntu3.10).
+unzip já é a versão mais nova (6.0-28ubuntu4.1).
+0 pacotes atualizados, 0 pacotes novos instalados, 0 a serem removidos e 35 não atualizados.
+
+== Nuclei ==
+[[34mINF[0m] Nuclei Engine Version: v3.11.1
+[[34mINF[0m] Nuclei Config Directory: /home/pedrocoelho/.config/nuclei
+[[34mINF[0m] Nuclei Cache Directory: /home/pedrocoelho/.cache/nuclei
+[[34mINF[0m] PDCP Directory: /home/pedrocoelho/.pdcp
+
+                     __     _
+   ____  __  _______/ /__  (_)
+  / __ \/ / / / ___/ / _ \/ /
+ / / / / /_/ / /__/ /  __/ /
+/_/ /_/\__,_/\___/_/\___/_/   v3.11.1
+
+		projectdiscovery.io
+
+[[34mINF[0m] No new updates found for nuclei templates
+Templates CVE: 4988
+Templates KEV/vKEV: 2365
+Templates WordPress: 1909
+Templates RCE: 6853
+
+== CISA KEV ==
+Versão: 2026.12.11
+Total: 1826
+
+== SearchSploit ==
+Atualizar ExploitDB/SearchSploit agora? Digite SIM: [i] Updating via Git (Expect daily updates): exploitdb ~ /opt/exploitdb
+
+
+[i] Git pull'ing
+POST git-upload-pack (305 bytes)
+From https://gitlab.com/exploit-database/exploitdb
+ * branch                main       -> FETCH_HEAD
+ = [up to date]          main       -> upstream/main
+Already up to date.
+
+[*] Git update finished
+[i] Path: /opt/exploitdb/
+[i] Updating via Git (Expect daily updates): exploitdb-papers ~ /opt/exploitdb-papers
+
+
+[i] Git pull'ing
+POST git-upload-pack (305 bytes)
+From https://gitlab.com/exploit-database/exploitdb-papers
+ * branch            main       -> FETCH_HEAD
+ = [up to date]      main       -> upstream/main
+Already up to date.
+
+[*] Git update finished
+[i] Path: /opt/exploitdb-papers/
+SearchSploit não atualizou. Veja dono/permissão do repositório.
+
+== Versões ==
+-- nmap
+Nmap version 7.94SVN ( https://nmap.org )
+Platform: x86_64-pc-linux-gnu
+-- whatweb
+WhatWeb version 0.5.5 ( https://www.morningstarsecurity.com/research/whatweb/ )
+-- nuclei
+-- msfconsole
+-- node
+v22.23.2
+-- python3
+Python 3.12.3
+
+Setup pronto. Próxima etapa: ./scripts/01-identificar.sh

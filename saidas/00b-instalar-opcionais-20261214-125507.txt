@@ -1,0 +1,61 @@
+Saída: /home/pedrocoelho/Downloads/rce-framework-pedro/saidas/00b-instalar-opcionais-20261214-125507.txt
+
+== OSV-Scanner ==
+Baixando binário oficial do OSV-Scanner: osv-scanner_linux_amd64
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+ 15 55.4M   15 8525k    0     0  5846k      0  0:00:09  0:00:01  0:00:08 5846k 34 55.4M   34 19.0M    0     0  7943k      0  0:00:07  0:00:02  0:00:05 10.7M 54 55.4M   54 30.2M    0     0  8952k      0  0:00:06  0:00:03  0:00:03 10.9M 75 55.4M   75 41.8M    0     0  9621k      0  0:00:05  0:00:04  0:00:01 11.1M 96 55.4M   96 53.3M    0     0   9.7M      0  0:00:05  0:00:05 --:--:-- 11.2M100 55.4M  100 55.4M    0     0   9.8M      0  0:00:05  0:00:05 --:--:-- 11.2M
+osv-scanner version: 2.7.1
+osv-scalibr version: 0.5.3
+commit: 02f96a40691c2d155fdda799af436e111231e365
+built at: 2026-11-09T03:39:40Z
+
+== WPScan ==
+Docker encontrado. Baixando imagem oficial do WPScan.
+Using default tag: latest
+latest: Pulling from wpscanteam/wpscan
+3b814c239f81: Pulling fs layer
+b1de8aa10dc9: Pulling fs layer
+a123865c6655: Pulling fs layer
+b461f55a538d: Pulling fs layer
+3c7a43010241: Pulling fs layer
+881fc932939e: Pulling fs layer
+555aede9dcf5: Pulling fs layer
+4f4fb700ef54: Pulling fs layer
+4f4fb700ef54: Pulling fs layer
+4ebee8437c61: Pulling fs layer
+881fc932939e: Already exists
+4f4fb700ef54: Already exists
+a123865c6655: Download complete
+3b814c239f81: Download complete
+3c7a43010241: Download complete
+555aede9dcf5: Download complete
+4ebee8437c61: Download complete
+44136fa355b3: Already exists
+a123865c6655: Pull complete
+4adfdbc87437: Download complete
+b1de8aa10dc9: Download complete
+b461f55a538d: Download complete
+b461f55a538d: Pull complete
+3c7a43010241: Pull complete
+555aede9dcf5: Pull complete
+b1de8aa10dc9: Pull complete
+4f4fb700ef54: Pull complete
+4ebee8437c61: Pull complete
+3b814c239f81: Pull complete
+Digest: sha256:428abd3f648d7b1f19961fb6f9130fd0be2bc2afd0bc4cf9c57a53c990f8720d
+Status: Downloaded newer image for wpscanteam/wpscan:latest
+docker.io/wpscanteam/wpscan:latest
+Current Version: 4.2.1
+Last DB Update: 2026-11-19
+
+
+== PATH ==
+~/.local/bin já está no PATH.
+
+== Conferência ==
+OK      wpscan -> /home/pedrocoelho/.local/bin/wpscan
+OK      osv-scanner -> /home/pedrocoelho/.local/bin/osv-scanner
+Se acabou de mexer no PATH, abra um terminal novo ou rode: source ~/.bashrc

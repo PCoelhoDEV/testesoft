@@ -1,0 +1,2 @@
+Saída: /home/pedrocoelho/Downloads/rce-framework-pedro/saidas/13-openmage-soap-20261214-131906.txt
+Nenhum PHP com SoapClient encontrado. Rode: ls /usr/bin/php* && php -v

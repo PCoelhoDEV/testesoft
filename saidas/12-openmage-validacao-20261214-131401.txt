@@ -1,0 +1,22 @@
+Saída: /home/pedrocoelho/Downloads/rce-framework-pedro/saidas/12-openmage-validacao-20261214-131401.txt
+
+== SOAP sem sessão, operação pública de país ==
+directoryCountryList status 500 tamanho 311 fault ['SOAP-ENV:Server', "Procedure 'directoryCountryList' not present"]
+catalogProductList status 500 tamanho 309 fault ['SOAP-ENV:Server', "Procedure 'catalogProductList' not present"]
+
+== Depoimento/upload, só leitura do formulário e JS ==
+formulario depoimento encontrado tamanho 7512
+action [ALVO]/depoimentos/index/submit/
+method post
+enctype multipart/form-data
+campos ['cidade', 'email', 'estado', 'rating_summary', 'testimonialForm', 'testimonial_img', 'texto', 'usuario']
+accept []
+hidden []
+JS citando depoimento/testimonial: [('/js/jquery/application.js', [])]
+
+== Source maps CSS ==
+/vendor/BIS2BIS/Search/view/web/frontend/css/search_base.css.map status 403 tamanho 513 tipo text/html
+/skin/frontend/megamix/2024/css/screen.css.map status 200 tamanho 334732 tipo application/octet-stream
+
+Leitura: SOAP com fault de sessão/autenticação é barreira funcionando. SOAP devolvendo dado sem sessão é achado. Upload sem accept no HTML não prova aceite no servidor; validação real exige arquivo inofensivo e conta/fluxo combinado.
+Cópia redigida: /home/pedrocoelho/Downloads/rce-framework-pedro/saidas/12-openmage-validacao-20261214-131401.txt.redigido.txt

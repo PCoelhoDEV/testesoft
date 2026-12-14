@@ -1,0 +1,34 @@
+Saída: /home/pedrocoelho/Downloads/rce-framework-pedro/saidas/13-openmage-soap-20261214-131949.txt
+PHP usado: php8.3
+
+== /api/v2_soap?wsdl=1 ==
+funcoes: 134
+callResponseParam call(callParam $parameters)
+multiCallResponseParam multiCall(multiCallParam $parameters)
+endSessionResponseParam endSession(endSessionParam $parameters)
+loginResponseParam login(loginParam $parameters)
+startSessionResponseParam startSession()
+resourcesResponseParam resources(resourcesRequestParam $parameters)
+globalFaultsResponseParam globalFaults(globalFaultsParam $parameters)
+resourceFaultsResponseParam resourceFaults(resourceFaultsParam $parameters)
+directoryCountryListResponseParam directoryCountryList(directoryCountryListRequestParam $parameters)
+directoryRegionListResponseParam directoryRegionList(directoryRegionListRequestParam $parameters)
+customerCustomerListResponseParam customerCustomerList(customerCustomerListRequestParam $parameters)
+customerCustomerCreateResponseParam customerCustomerCreate(customerCustomerCreateRequestParam $parameters)
+faultcode: 5
+faultstring: Session expired. Try to relogin.
+
+== /api/soap?wsdl=1 ==
+funcoes: 8
+anyType call(string $sessionId, string $resourcePath, anyType $args)
+FixedArray multiCall(string $sessionId, FixedArray $calls, anyType $options)
+boolean endSession(string $sessionId)
+string login(string $username, string $apiKey)
+string startSession()
+FixedArray resources(string $sessionId)
+FixedArray globalFaults(string $sessionId)
+FixedArray resourceFaults(string $resourceName, string $sessionId)
+faultcode: 5
+faultstring: Session expired. Try to relogin.
+
+Leitura: fault de sessao/autenticacao e barreira funcionando. Dado devolvido com sessao falsa e achado.

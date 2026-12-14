@@ -1,0 +1,9 @@
+Saída: /home/pedrocoelho/Downloads/rce-framework-pedro/saidas/13-openmage-soap-20261214-131830.txt
+
+== /api/v2_soap?wsdl=1 ==
+erro cliente SOAP: Class "SoapClient" not found
+
+== /api/soap?wsdl=1 ==
+erro cliente SOAP: Class "SoapClient" not found
+
+Leitura: fault de sessao/autenticacao e barreira funcionando. Dado devolvido com sessao falsa e achado.

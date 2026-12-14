@@ -1,0 +1,55 @@
+perfil	quando_usar	tags_nuclei	observacao
+geral-web	Sem tecnologia clara	exposure	Exposição e arquivo público
+misconfig	Configuração web	misconfig	Cabeçalho CORS painel e erro
+magento	Magento ou Adobe Commerce	magento	Ecommerce PHP
+openmage	OpenMage Magento 1	magento	Fork Magento 1
+prestashop	PrestaShop	prestashop	Ecommerce PHP
+opencart	OpenCart	opencart	Ecommerce PHP
+woocommerce	WooCommerce	woocommerce	WordPress ecommerce
+shopify	Shopify	shopify	SaaS ecommerce
+wordpress	WordPress plugin ou tema	magento	Magento ou Adobe Commerce	magento	Ecommerce PHP
+openmage	OpenMage Magento 1	magento	Fork Magento 1
+prestashop	PrestaShop	prestashop	Ecommerce PHP
+opencart	OpenCart	opencart	Ecommerce PHP
+woocommerce	WooCommerce	woocommerce	WordPress ecommerce
+shopify	Shopify	shopify	SaaS ecommerce
+wordpress	Usar também WPScan
+drupal	Drupal ou módulo	drupal	CMS e módulo contribuído
+joomla	Joomla ou extensão	joomla	CMS e extensão
+typo3	TYPO3	typo3	CMS
+ghost	Ghost CMS	ghost	CMS
+apache	Apache httpd	apache	Servidor web
+nginx	nginx	nginx	Servidor web
+php	PHP genérico	php	Linguagem e framework
+laravel	Laravel	laravel	Framework PHP
+tomcat	Apache Tomcat	tomcat	Java web
+java	Java web genérico	java	Framework e desserialização
+iis	IIS	iis	Microsoft web
+aspnet	ASP.NET	aspnet	Microsoft aplicação
+node	Node.js	nodejs	Runtime e dependência
+express	Express	express	Framework Node
+nextjs	Next.js	nextjs	Framework React
+react	React ou React Server Components	react	Framework e RSC
+vite	Vite ou dev server	vite	Dev server exposto
+python	Python web	python	Framework e parser
+django	Django	django	Framework Python
+flask	Flask	flask	Framework Python
+rails	Ruby on Rails	rails	Framework Ruby
+go	Go web	golang	Produto e biblioteca Go
+api	API moderna	api	Exposição e autenticação
+supabase	Supabase	supabase	RLS storage e chave
+firebase	Firebase	firebase	Regra e chave
+rede	Serviço de rede	network	Porta e serviço
+appliance	Appliance corporativo	appliance	Painel e produto de borda
+vpn	VPN ou gateway	vpn	Borda e acesso remoto
+backup	Backup ou RMM	backup	Ferramenta com permissão alta
+file-transfer	Transferência de arquivo	file-transfer	Upload e processamento
+kev	Falhas exploradas conhecidas	kev	Varredura ampla só sob pedido
+rce	RCE conhecido	rce	Templates de execução remota
+upload	Upload e arquivo	upload	Upload e processamento
+ssti	Template injection	ssti	Template no servidor
+deserialization	Desserialização	deserialization	Objeto serializado
+command-injection	Command injection	command-injection	Comando do sistema
+path-traversal	Path traversal	path-traversal	Arquivo fora da pasta
+xxe	XXE	xxe	Parser XML
+ssrf	SSRF	ssrf	Rede interna e metadata

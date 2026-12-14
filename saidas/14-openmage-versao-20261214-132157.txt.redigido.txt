@@ -1,0 +1,44 @@
+Saída: /home/pedrocoelho/Downloads/rce-framework-pedro/saidas/14-openmage-versao-20261214-132157.txt
+== Hashes do alvo ==
+js/varien/js.js 21602 c3cf3550a378ca10
+js/varien/form.js 11714 30d20c37a549470a
+js/mage/cookies.js 2615 df25e4d8d2c921d5
+js/mage/translate.js 1597 5bf45751589470f4
+js/prototype/prototype.js 130212 2ab26e9eaca6c0ee
+js/scriptaculous/effects.js 38745 328cab78ebb3e3c4
+skin/frontend/base/default/css/styles.css 89517 331aa378dfd934f3
+
+== Comparação com tags OpenMage no GitHub ==
+v20.19.5 matches 1 js/scriptaculous/effects.js
+v20.19.4 matches 1 js/scriptaculous/effects.js
+v20.19.3 matches 1 js/scriptaculous/effects.js
+v20.19.2 matches 1 js/scriptaculous/effects.js
+v20.19.1 matches 1 js/scriptaculous/effects.js
+v20.19.0 matches 1 js/scriptaculous/effects.js
+v20.18.7 matches 1 js/scriptaculous/effects.js
+v20.18.6 matches 1 js/scriptaculous/effects.js
+v20.18.5 matches 1 js/scriptaculous/effects.js
+v20.18.4 matches 1 js/scriptaculous/effects.js
+v20.18.3 matches 1 js/scriptaculous/effects.js
+v20.18.2 matches 1 js/scriptaculous/effects.js
+v20.18.0 matches 1 js/scriptaculous/effects.js
+v20.17.0 matches 1 js/scriptaculous/effects.js
+v20.16.0 matches 1 js/scriptaculous/effects.js
+v20.15.0 matches 1 js/scriptaculous/effects.js
+v20.14.0 matches 1 js/scriptaculous/effects.js
+v20.13.0 matches 1 js/scriptaculous/effects.js
+v20.12.0 matches 1 js/scriptaculous/effects.js
+v20.11.0 matches 1 js/scriptaculous/effects.js
+v20.10.0 matches 1 js/scriptaculous/effects.js
+v20.9.0 matches 1 js/scriptaculous/effects.js
+v20.8.0 matches 1 js/scriptaculous/effects.js
+v20.7.0 matches 1 js/scriptaculous/effects.js
+v20.6.0 matches 1 js/scriptaculous/effects.js
+v20.5.0 matches 1 js/scriptaculous/effects.js
+v20.4.0 matches 1 js/scriptaculous/effects.js
+v20.3.0 matches 1 js/scriptaculous/effects.js
+v20.2.0 matches 1 js/scriptaculous/effects.js
+v20.1.0 matches 1 js/scriptaculous/effects.js
+v20.0.0 matches 1 js/scriptaculous/effects.js
+
+Leitura: match em arquivo core é pista forte de faixa de versão. Zero match pode ser minificação, customização, CDN alterando arquivo ou versão fora da lista.

@@ -1,0 +1,42 @@
+Saída: /home/pedrocoelho/Downloads/rce-framework-pedro/saidas/10-openmage-20261214-130859.txt
+
+== Endpoints Magento/OpenMage, só leitura ==
+/admin                                 status=200 tamanho=85439 tipo=text/html; charset=UTF-8 titulo='Entrar na Página de Administração' sinais=form_key,login[username],login[password],file
+/customer/account/login/               status=200 tamanho=140462 tipo=text/html; charset=UTF-8 titulo='Login de Cliente' sinais=form_key,login[username],login[password],file,Magento
+/checkout/cart/                        status=200 tamanho=150345 tipo=text/html; charset=UTF-8 titulo='Carrinho' sinais=file,Magento
+/catalogsearch/result/?q=teste         status=200 tamanho=302597 tipo=text/html; charset=UTF-8 titulo="Resultados para: 'teste'" sinais=login[username],login[password],file,Magento
+/api/soap?wsdl                         status=200 tamanho=9225 tipo=text/xml; charset=UTF-8 titulo='' sinais=wsdl,definitions,Magento
+/api/v2_soap?wsdl                      status=200 tamanho=308348 tipo=text/xml; charset=UTF-8 titulo='' sinais=wsdl,definitions,custom_options,file,upload,Magento
+/index.php/api/soap?wsdl               status=200 tamanho=9235 tipo=text/xml; charset=UTF-8 titulo='' sinais=wsdl,definitions,Magento
+/index.php/api/v2_soap?wsdl            status=200 tamanho=308358 tipo=text/xml; charset=UTF-8 titulo='' sinais=wsdl,definitions,custom_options,file,upload,Magento
+/api/rest/products                     status=404 tamanho=302991 tipo=text/html; charset=UTF-8 titulo='404 Não Encontrado' sinais=login[username],login[password],file,Magento
+/api/rest/customers                    status=404 tamanho=302991 tipo=text/html; charset=UTF-8 titulo='404 Não Encontrado' sinais=login[username],login[password],file,Magento
+/rss/catalog/notifystock/              status=404 tamanho=302991 tipo=text/html; charset=UTF-8 titulo='404 Não Encontrado' sinais=login[username],login[password],file,Magento
+/rss/order/status/                     status=404 tamanho=302991 tipo=text/html; charset=UTF-8 titulo='404 Não Encontrado' sinais=login[username],login[password],file,Magento
+/media/                                status=403 tamanho=513 tipo=text/html titulo='403 Forbidden' sinais=
+/media/custom_options/                 status=404 tamanho=302991 tipo=text/html; charset=UTF-8 titulo='404 Não Encontrado' sinais=login[username],login[password],file,Magento
+/media/custom_options/quote/           status=404 tamanho=302991 tipo=text/html; charset=UTF-8 titulo='404 Não Encontrado' sinais=login[username],login[password],file,Magento
+/skin/frontend/                        status=403 tamanho=513 tipo=text/html titulo='403 Forbidden' sinais=
+/js/varien/js.js                       status=200 tamanho=21602 tipo=application/javascript titulo='' sinais=file,Magento
+/errors/                               status=403 tamanho=513 tipo=text/html titulo='403 Forbidden' sinais=
+/errors/processor.php                  status=200 tamanho=0 tipo=text/html; charset=UTF-8 titulo='' sinais=
+/cron.php                              status=200 tamanho=0 tipo=text/html; charset=UTF-8 titulo='' sinais=
+/install.php                           status=403 tamanho=513 tipo=text/html titulo='403 Forbidden' sinais=
+/get.php                               status=500 tamanho=0 tipo=text/html; charset=UTF-8 titulo='' sinais=
+/mage.php                              status=404 tamanho=302991 tipo=text/html; charset=UTF-8 titulo='404 Não Encontrado' sinais=login[username],login[password],file,Magento
+/shell/                                status=403 tamanho=513 tipo=text/html titulo='403 Forbidden' sinais=
+/var/log/                              status=403 tamanho=513 tipo=text/html titulo='403 Forbidden' sinais=
+/var/report/                           status=403 tamanho=513 tipo=text/html titulo='403 Forbidden' sinais=
+/app/etc/                              status=403 tamanho=513 tipo=text/html titulo='403 Forbidden' sinais=
+/downloader/                           status=403 tamanho=513 tipo=text/html titulo='403 Forbidden' sinais=
+/pkginfo/                              status=403 tamanho=513 tipo=text/html titulo='403 Forbidden' sinais=
+
+== Produto e upload na vitrine ==
+links .html candidatos: 8
+produto status=200 tamanho=374012 forms=3 file_inputs=0 sinais=
+produto status=200 tamanho=366155 forms=3 file_inputs=0 sinais=
+produto status=200 tamanho=385741 forms=3 file_inputs=0 sinais=
+
+== Leitura ==
+Admin 200 confirma exposição de login, não acesso. SOAP/WSDL confirma API legada exposta. File input em produto confirma superfície de upload para validar versão e extensão com arquivo inofensivo.
+403 em app/etc, downloader, var/log e var/report é bom sinal. 404 grande repetido costuma ser página de erro da loja.

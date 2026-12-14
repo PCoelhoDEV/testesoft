@@ -1,0 +1,2 @@
+
+Listing available v10.5.4 nuclei templates for /home/pedrocoelho/nuclei-templates

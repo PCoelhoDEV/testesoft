@@ -1,0 +1,85 @@
+Saída: /home/pedrocoelho/Downloads/rce-framework-pedro/saidas/05-nuclei-perfil-20261214-130439.txt
+Perfis:
+geral-web        Sem tecnologia clara
+misconfig        Configuração web
+magento          Magento ou Adobe Commerce
+openmage         OpenMage Magento 1
+prestashop       PrestaShop
+opencart         OpenCart
+woocommerce      WooCommerce
+shopify          Shopify
+wordpress        WordPress plugin ou tema
+openmage         OpenMage Magento 1
+prestashop       PrestaShop
+opencart         OpenCart
+woocommerce      WooCommerce
+shopify          Shopify
+wordpress        Usar também WPScan
+drupal           Drupal ou módulo
+joomla           Joomla ou extensão
+typo3            TYPO3
+ghost            Ghost CMS
+apache           Apache httpd
+nginx            nginx
+php              PHP genérico
+laravel          Laravel
+tomcat           Apache Tomcat
+java             Java web genérico
+iis              IIS
+aspnet           ASP.NET
+node             Node.js
+express          Express
+nextjs           Next.js
+react            React ou React Server Components
+vite             Vite ou dev server
+python           Python web
+django           Django
+flask            Flask
+rails            Ruby on Rails
+go               Go web
+api              API moderna
+supabase         Supabase
+firebase         Firebase
+rede             Serviço de rede
+appliance        Appliance corporativo
+vpn              VPN ou gateway
+backup           Backup ou RMM
+file-transfer    Transferência de arquivo
+kev              Falhas exploradas conhecidas
+rce              RCE conhecido
+upload           Upload e arquivo
+ssti             Template injection
+deserialization  Desserialização
+command-injection Command injection
+path-traversal   Path traversal
+xxe              XXE
+ssrf             SSRF
+Perfil identificado: Modo seguro ou completo? [seguro]: Rate-limit [10]: Concorrência [5]: Severidade [low,medium,high,critical]: Modo completo: sem excluir dos,intrusive,fuzz.
+Perfil: openmage
+Tags: magento
+magento
+Rate-limit: 10
+Concorrência: 5
+Severidade: low,medium,high,critical
+
+== Templates que entram no recorte ==
+
+Listing available v10.5.4 nuclei templates for /home/pedrocoelho/nuclei-templates
+Quantidade listada: 2
+Rodar Nuclei neste alvo autorizado? Digite SIM: 
+                     __     _
+   ____  __  _______/ /__  (_)
+  / __ \/ / / / ___/ / _ \/ /
+ / / / / /_/ / /__/ /  __/ /
+/_/ /_/\__,_/\___/_/\___/_/   v3.11.1
+
+		projectdiscovery.io
+
+[[93mWRN[0m] Excluded 205 template[s] with known weak matchers / tags excluded from default run using .nuclei-ignore
+[[34mINF[0m] Current nuclei version: v3.11.1 ([92mlatest[0m)
+[[34mINF[0m] Current nuclei-templates version: v10.5.4 ([92mlatest[0m)
+[[34mINF[0m] Targets loaded for current scan: 1
+[[34mINF[0m] Scan completed in 1.179603ms. No results found.
+[[1;31mFTL[0m] Could not run nuclei: no templates provided for scan
+Saída Nuclei: /home/pedrocoelho/Downloads/rce-framework-pedro/saidas/nuclei-openmage-20261214-130505.txt
+0 matches fecha template público conhecido nesse recorte. Não prova aplicação segura.

@@ -1,0 +1,64 @@
+Saída: /home/pedrocoelho/Downloads/rce-framework-pedro/saidas/19-frontend-backend-20261214-135844.txt
+home 200 server None tamanho 404950
+content-security-policy ausente
+strict-transport-security presente
+x-frame-options presente
+x-content-type-options presente
+referrer-policy presente
+permissions-policy presente
+assets 50
+ asset 200 1239 /cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js
+ asset 200 20902 /js/bis2bis/minicart/web/js/minicart/minicart.js?q=20251216
+ asset 200 97162 /js/vendor/jquery-1.12.4.min.js
+ asset 200 2285 /vendor/BIS2BIS/Search/view/web/adminhtml/js/help.js?q=20251216
+ asset 200 311 /vendor/BIS2BIS/Search/view/web/frontend/css/search.css?q=20251216
+ asset 200 113730 /vendor/BIS2BIS/Search/view/web/frontend/css/search_base.css?q=20251216
+ asset 200 10992 /vendor/BIS2BIS/Search/view/web/frontend/js/autocomplete/autocomplete.js?q=20251216
+ asset 200 1139 /vendor/BIS2BIS/Search/view/web/frontend/js/autocomplete/form.js?q=20251216
+ asset 200 53103 /vendor/BIS2BIS/Search/view/web/frontend/js/core/backbone.js?q=20251216
+ asset 200 86986 /vendor/BIS2BIS/Search/view/web/frontend/js/core/jquery.min.js?q=20251216
+ asset 200 13429 /vendor/BIS2BIS/Search/view/web/frontend/js/core/underscore.js?q=20251216
+ asset 200 2683 /vendor/BIS2BIS/Search/view/web/frontend/js/history.js?q=20251216
+ asset 200 17171 /vendor/BIS2BIS/Search/view/web/frontend/js/jstorage.js?q=20251216
+ asset 200 2567 /vendor/BIS2BIS/Search/view/web/frontend/js/search.js?q=20251216
+ asset 200 287 /vendor/BIS2BIS/Search/view/web/frontend/js/searchValue.js?q=20251216
+ asset 200 809 https://www.distribuidoramegamix.com.br/js/avisolgpd/avisolgpd.min.js?q=20251216
+ asset 200 1906 https://www.distribuidoramegamix.com.br/js/bannerebit/ebit.js?q=20251216
+ asset 200 214 https://www.distribuidoramegamix.com.br/js/bis2bis/device/detector.js?q=20251216
+ asset 200 5746 https://www.distribuidoramegamix.com.br/js/ecommerceteam/cloud-zoom.1.0.2.min.js?q=20251216
+ asset 200 1282 https://www.distribuidoramegamix.com.br/js/fancybox/funcoesFancy.js?q=20251216
+ asset 200 6426 https://www.distribuidoramegamix.com.br/js/freteproduto/index.js?q=20251216
+ asset 200 6001 https://www.distribuidoramegamix.com.br/js/instagramFeed/InstagramFeed.js?q=20251216
+ asset 200 9358 https://www.distribuidoramegamix.com.br/js/jquery/application.js?q=20251216
+ asset 200 731 https://www.distribuidoramegamix.com.br/js/jquery/jquery.ba-throttle-debounce.min.js?q=20251216
+ asset 200 721 https://www.distribuidoramegamix.com.br/js/jquery/jquery.inputCtl.min.js?q=20251216
+ asset 200 7447 https://www.distribuidoramegamix.com.br/js/jquery/jquery.maskedinput.min.js?q=20251216
+ asset 200 678 https://www.distribuidoramegamix.com.br/js/jquery/marcascategoria.js?q=20251216
+ asset 200 90698 https://www.distribuidoramegamix.com.br/js/jquery/plugins.min.js?q=20251216
+api 55
+upload 0
+admin 3
+login 26
+checkout 3
+payment 2
+pix 13
+webhook 0
+supabase 0
+firebase 0
+netlify 0
+function 2537
+token 3
+secret 0
+service_role 0
+sourceMappingURL 1
+dominios_citados accounts.google.com,ajax.googleapis.com,api.whatsapp.com,backbonejs.org,benalman.com,code.google.com,connect.facebook.net,custom.transaction,fonts.googleapis.com,fonts.gstatic.com,github.com,googleads.g.doubleclick.net,js-agent.newrelic.com,kenwheeler.github.io,outwestmedia.com,s.pinimg.com,ssl.google-analytics.com,static.biggylabs.com.br,static.cloudflareinsights.com,static.getbutton.io,static.whatshelp.io,stats.g.doubleclick.net,web.whatsapp.com,whatsapp.com,widget.getbutton.io,www.bis2bis.com.br,www.distribuidoramegamix.com.br,www.facebook.com,www.google-analytics.com,www.google.com,www.google.com.br,www.googleadservices.com,www.googletagmanager.com,www.instagram.com,www.mercurytide.co.uk,www.w3.org
+/robots.txt 200 1391 
+/sitemap.xml 404 302707 
+/.env 403 513 
+/.git/HEAD 403 513 
+/.netlify/functions/ 403 513 
+/api/ 500 269 
+/admin 200 85433 
+/login 404 302707 
+Leitura: front estatico nao executa upload PHP. Backend/API citado e a superficie real para logica, auth e RCE.
+Cópia redigida: /home/pedrocoelho/Downloads/rce-framework-pedro/saidas/19-frontend-backend-20261214-135844.txt.redigido.txt
